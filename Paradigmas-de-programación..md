@@ -1,4 +1,4 @@
-**#UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA**
+**UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA**
 
 ### Nombre: Luisa Bermeo
 ### Asignatura:Fundamentos de programación.
@@ -25,6 +25,7 @@
 # Paradigma imperativo  
 ## Es un tipo de paradigma que describe el estado del programa y sentencias que cambian dicho estado. Los programas imperativos están unidas por instrucciones que indican a la máquina como realizar las tareas que el usuario desea.En el pasado este paradigmas fue el más utilizado y en el que algunos programadores empezaron con su trabajo de programación, soportan lenguajes como C, Basic y Pascal.
 
+### BIBLIOGRAFÍA:
 
 
 
