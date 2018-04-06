@@ -1,3 +1,8 @@
+** UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA**
+
+# Nombre: Luisa Bermeo
+# Asignatura:Fundamentos de programación.
+ 
 # ¿Qué es un paradigma de programación?
 ## Es un conjunto de ideas que describe la forma de entender la construcción de un programa, donde se puede determinar los métodos y las herramientas para que una persona realicé la construcción del software.
 ## Existe diversos tipos de paradigmas de programación y a continuación los más importantes serán mencionados.
@@ -18,7 +23,7 @@
 ## Está determinado por eventos o mensajes desde otros programas, los programas desarrollados con este paradigma implementan un bucle principal donde se ejecutan las secciones principales.La mayoría de librerías para el desarrollo de aplicaciones con GUI como GTK o QT están diseñadas para ser dirigidas por eventos.
 
 # Paradigma imperativo  
-
+## Es un tipo de paradigma que describe el estado del programa y sentencias que cambian dicho estado. Los programas imperativos están unidas por instrucciones que indican a la máquina como realizar las tareas que el usuario desea.En el pasado este paradigmas fue el más utilizado y en el que algunos programadores empezaron con su trabajo de programación, soportan lenguajes como C, Basic y Pascal.
 
 
 
