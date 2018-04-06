@@ -1,7 +1,7 @@
-** UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA**
+**** #UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA****
 
-# Nombre: Luisa Bermeo
-# Asignatura:Fundamentos de programación.
+### Nombre: Luisa Bermeo
+### Asignatura:Fundamentos de programación.
  
 # ¿Qué es un paradigma de programación?
 ## Es un conjunto de ideas que describe la forma de entender la construcción de un programa, donde se puede determinar los métodos y las herramientas para que una persona realicé la construcción del software.
