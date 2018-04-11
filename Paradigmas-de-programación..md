@@ -26,6 +26,11 @@
 ## Es un tipo de paradigma que describe el estado del programa y sentencias que cambian dicho estado. Los programas imperativos están unidas por instrucciones que indican a la máquina como realizar las tareas que el usuario desea.En el pasado este paradigmas fue el más utilizado y en el que algunos programadores empezaron con su trabajo de programación, soportan lenguajes como C, Basic y Pascal.
 
 ### BIBLIOGRAFÍA:
+Paradigmas de programación - EcuRed. (n.d.). Retrieved April 11, 2018, from https://www.ecured.cu/Paradigmas_de_programación
+(“full-text,” n.d.)
+(“Paradigmas de programación - EcuRed,” n.d.)
+
+
 
 
 
