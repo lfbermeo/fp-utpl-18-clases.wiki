@@ -27,8 +27,6 @@
 
 ### BIBLIOGRAFÍA:
 Paradigmas de programación - EcuRed. (n.d.). Retrieved April 11, 2018, from https://www.ecured.cu/Paradigmas_de_programación
-(“full-text,” n.d.)
-(“Paradigmas de programación - EcuRed,” n.d.)
 
 
 
